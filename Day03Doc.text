@@ -1,0 +1,77 @@
+Here’s a **Day 3 (1.5 hrs)** breakdown for **Python: Functions & Conditional Statements practice**:
+
+---
+
+### 🔹 Total Time: \~1.5 hrs
+
+#### **Part 1: Quick Revision (15 min)**
+
+* **Functions**:
+
+  * Defining (`def`), calling, returning values.
+  * Parameters (default, positional, keyword, `*args`, `**kwargs`).
+* **Conditionals**:
+
+  * `if`, `elif`, `else`.
+  * Nested conditions.
+  * Logical operators (`and`, `or`, `not`).
+
+👉 Write 2–3 small examples for warm-up.
+
+---
+
+#### **Part 2: Guided Practice (35 min)**
+
+Do short coding tasks:
+
+1. **Even/Odd Checker**
+   Write a function that takes a number and prints whether it’s even or odd.
+
+2. **Grading System**
+   Function that takes a score (0–100) and returns a grade (`A`, `B`, etc.) using `if-elif`.
+
+3. **Simple Calculator**
+   Function with two numbers + operator (`+,-,*,/`) as arguments → return result.
+
+---
+
+#### **Part 3: Problem-Solving Practice (30 min)**
+
+Slightly bigger problems:
+
+1. **Palindrome Checker**
+   Function that checks if a string is a palindrome (same forward/backward).
+
+2. **Prime Number Checker**
+   Function that returns `True/False` if a number is prime.
+
+3. **FizzBuzz** (classic)
+   Function that prints numbers from 1–50:
+
+   * If divisible by 3 → “Fizz”
+   * If divisible by 5 → “Buzz”
+   * If both → “FizzBuzz”
+
+---
+
+#### **Part 4: Mini Challenge (10 min)**
+
+👉 Combine both concepts:
+
+* Write a function `is_leap_year(year)` using conditionals.
+* Then, another function `days_in_month(year, month)` that uses `is_leap_year` to return correct days.
+
+---
+
+#### **Part 5: Wrap-Up & Notes (5–10 min)**
+
+* Note down **patterns** you used (loops + conditionals inside functions).
+* Reflect: which parts were easy/difficult?
+
+---
+
+⚡ Pro Tip: Use an online judge (like **LeetCode easy problems** or **HackerRank Python Warmup**) for extra practice if time allows.
+
+---
+
+Do you want me to also **create actual practice exercises with input/output examples** for each task so you can try them directly?
